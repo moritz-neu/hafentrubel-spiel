@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BLEVIxfT.js","./index-XcS-hEya.js","./index-1m3rdtMr.css"])))=>i.map(i=>d[i]);
+import{a as e,t}from"./index-XcS-hEya.js";var n=e(`Preferences`,{web:()=>t(()=>import(`./web-BLEVIxfT.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1,2]),import.meta.url)}),r=`hafen.spielstand`;function i(){return{lies:async()=>(await n.get({key:r})).value,schreibe:async e=>{await n.set({key:r,value:e})}}}export{i as zweitkopieApp};

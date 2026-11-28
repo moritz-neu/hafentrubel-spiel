@@ -1,0 +1,18 @@
+{
+  "name": "Hafentrubel",
+  "short_name": "Hafentrubel",
+  "description": "Stau-Rätsel im Hafen: Boote raus, Urlauber an Bord.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4FB3D4",
+  "theme_color": "#FFE8B8",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
